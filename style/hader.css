@@ -1,0 +1,51 @@
+.hadder{
+  position: absolute;
+  top: 0px;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 100px;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: 55px;
+}
+.logo{
+  flex: 1;
+  color: rgb(12, 12, 12);
+  margin-left: 23px;
+  font-size: 25px;
+  font-weight: bold;
+  font-family: arial;
+}
+.right-hade-menu{
+  margin-right: 40px;
+}
+.right-hade-menu button{
+  height: 26px;
+  font-size: 14px;
+  padding-right: 5px;
+  font-family: arial;
+  margin-left: 15px;
+  background-color: transparent;
+  color: rgb(15, 15, 15);
+  cursor: pointer;
+  border-radius: 4px;
+   border: 1px solid;
+
+}
+.right-hade-menu button:hover{
+  height: 28px;
+  font-size: 16px;
+  background-color: rgb(165, 165, 168);
+
+}
+.login{
+  border: 1px solid;
+  border-color: white;
+  width: 80px;
+  padding-bottom: 3px;
+  padding-top: 3px;
+  box-shadow: inset 3px 3px 7px gray;
+}
+

@@ -1,0 +1,130 @@
+ 
+.login-menu{
+  position: absolute;
+  width: 280px;
+  display: flex;
+  flex-direction: column;
+  justify-content: top;
+  justify-content: right;
+  height: 360px;
+  border-radius: 10px;
+  border: 1px solid black;
+   margin-right: 90px;
+    
+}
+.cancel-icon{
+  background-color: rgb(99, 97, 97);
+  border: none;
+  width: 25px;
+  height: 25px;
+  margin-left: 91.1%;
+  border-radius: 6px;
+  font-weight: bold;
+}
+.login-discription,.rigister-discription{
+    display: flex;
+   justify-content: center; 
+   font-size: 22px;
+   font-weight: bold;
+   margin-bottom: 8px;
+}
+.email,.password,.check-password{
+  display: flex;
+  justify-content: center;
+  margin-bottom: 10px;
+  margin-right: 0px;
+  border: none;
+ 
+ 
+}
+
+.email-input,.password-input{
+   border: none;
+    margin-left: 0px;
+   border-bottom: 2px solid rgb(66, 66, 66);
+   background-color: transparent;
+}
+.email-input::placeholder,.password-input::placeholder{
+    color: rgb(34, 34, 34);
+}
+.email-icon-button,.toggle{
+   width: 40px;
+   height: 33px;
+   padding-top: 4px;
+   border: none;
+   border-bottom: 2px solid black;
+   font-size: 18px;
+   background-color: transparent;
+
+}
+
+.email-icon{
+   width: 16px;
+    height: 16px;
+       background-color: transparent;
+}
+.tell-user{
+  color: rgb(99, 96, 96);
+}
+.check-password:active{
+  color: rgb(3, 129, 30);
+}
+.login-button{
+  margin-left: 30px;
+  width: 220px;
+  border-radius: 8px;
+  font-size: 17px;
+  font-weight: bold;
+  padding: 4px;
+  background-color: transparent;
+  cursor: pointer;
+}
+.login-button:active{
+  background-color: aquamarine;
+  color: aliceblue;
+  box-shadow: inset 5px 5px 10px black
+}
+.aske-sinup{
+  margin-left: 30px;
+  margin-bottom: 5px;
+  color: rgb(8, 8, 8);
+}
+.signup{
+  font-weight: bold;
+  color: rgb(43, 55, 226);
+  cursor: pointer;
+}
+.signup:hover{
+  font-weight: bold;
+  color: rgb(240, 54, 29);
+  cursor: pointer;
+  font-size: 18px;
+  text-decoration: underline;
+}
+.login-with{
+  margin-left: 97px;
+  margin-top: 0px;
+  color: black;
+
+}
+.login-option{
+  margin-left: 32px;
+}
+.login-option img{
+  height: 30px;
+  width: 30px;
+  border-radius: 15px;
+  margin-left: 10px;
+  cursor: pointer;
+}
+.login-option img:hover{
+  height: 38px;
+  width: 38px;
+  border-radius: 19px;
+}
+.login-option img:active{
+  opacity: 0.3;
+}
+
+
+
